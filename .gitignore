@@ -4,3 +4,11 @@
 *.ptx
 *.cubin
 *.fatbin
+
+# Build folders
+/build*/
+/out/
+.vs/
+
+# NeDO example data (large; download it separately)
+/nedo-examples/
