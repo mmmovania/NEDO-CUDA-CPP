@@ -1,0 +1,19 @@
+NeDO CUDA viewer
+
+This project contains work derived from:
+
+- NeDO, Neural Deformable Optimizer (https://github.com/zhojyu/nedo), Apache License 2.0.
+  Network architecture, solver, energies, and the pretrained weights in assets/
+  (checkpoints/2026-12-28.pt, converted to raw float32 without changing the values).
+  src/app/original_scenes.cpp reproduces the example configs; the example data itself is not included.
+  Jingyu Zhou, Chenyang Zhou, Junjie Cao, Miles Macklin, Anka He Chen.
+- Newton (https://github.com/newton-physics/newton), Apache License 2.0.
+  Divide-and-Truncate and separating planes in src/sim/collision.h, by way of NeDO.
+  Copyright (c) 2025-2026 The Newton Developers.
+- NeDO-Web-Sim (https://github.com/scottstts/NeDO-Web-Sim), Apache License 2.0.
+  Bounded contact load for deep penetration, analytic colliders, material presets.
+
+The code was rewritten in C++/CUDA and modified.
+
+third_party/ contains glad (generated OpenGL loader) and stb (public domain / MIT); see the file headers.
+GLFW (zlib license) is downloaded at build time when it is not installed.
