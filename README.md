@@ -172,6 +172,9 @@ timings say nothing about GPU speed.
 | ![Squishy ball](docs/images/squishy-ball.jpg)<br>16. Squishy ball | ![Teapot random](docs/images/teapot-random.jpg)<br>17. Teapot random |
 | ![Beam mass ratio](docs/images/beam-mass-ratio.jpg)<br>19. Beam mass ratio | |
 
+To capture every scene on your own GPU (Windows), build the app and run `tools\snapshots.bat`. It replaces the images in
+`docs/images` and writes the time per step of each scene to `snapshots/timings.txt`.
+
 Not pictured: 8. Breakdancing, 14. Rumba, 18. Teapot flat, 20. Beam stiffness ratio.
 
 ## How it works

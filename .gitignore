@@ -12,3 +12,7 @@
 
 # NeDO example data (large; download it separately)
 /nedo-examples/
+
+# Output of tools/snapshots.bat and Python caches
+/snapshots/
+__pycache__/
